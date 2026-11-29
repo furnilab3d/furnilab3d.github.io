@@ -5,5 +5,9 @@ window.FURNILAB = {
   downloadUrl: "https://github.com/furnilab3d/furnilab3d.github.io/releases/latest/download/FurniLab3D-x64.msi",
   // Donation page, e.g. "https://ko-fi.com/yourname"
   donateUrl: "",
+  // Bank transfer (SEPA, euro); an empty IBAN hides the bank details.
+  recipient: "",
+  iban: "",
+  bic: "",
   email: "furnilab3d@gmail.com",
 };
