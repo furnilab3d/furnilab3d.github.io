@@ -1,7 +1,7 @@
 {
-    "version":  "1.2.6",
-    "installer":  "https://github.com/furnilab3d/furnilab3d.github.io/releases/download/v1.2.6/FurniLab3D-1.2.6-x64.msi",
-    "sha256":  "708A017004AAE79EE7D9C97A95458366E68CDB464E6FDA80EB25F5719C415877",
-    "notes_bg":  "- „За програмата“: бележка, че даренията са изцяло доброволни и не дават права върху програмата; бутон Buy Me a Coffee\n  (показва се, щом има страница).\n- „❤ Подкрепи проекта“ и в главното меню, до „Помощ“ (остава и долу вдясно).\n- Сайтът: връзка „❤ Подкрепи“ най-горе, която води до даренията; QR код за банков превод (SEPA) и копиране на IBAN на телефон.",
+    "version":  "1.2.7",
+    "installer":  "https://github.com/furnilab3d/furnilab3d.github.io/releases/download/v1.2.7/FurniLab3D-1.2.7-x64.msi",
+    "sha256":  "F8DB479859B4CF6BF849EA1A7C1AC0EA4A25394E2C1168C6C902B14709AF7CBB",
+    "notes_bg":  "- Wall and distance along the wall in every item\u0027s position (move to another wall\u0027s first free spot); new items and free-standing appliances on the chosen wall",
     "notes_en":  ""
 }
