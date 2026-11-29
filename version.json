@@ -1,7 +1,7 @@
 {
-    "version":  "0.13.1",
-    "installer":  "https://github.com/furnilab3d/furnilab3d.github.io/releases/download/v0.13.1/FurniLab3D-x64.msi",
-    "sha256":  "674F49E54BAA120BCB3D6713CC634BE8329FFFC2ADAA723A1062E11C3A33B269",
-    "notes_bg":  "- google.search index",
+    "version":  "1.2.3",
+    "installer":  "https://github.com/furnilab3d/furnilab3d.github.io/releases/download/v1.2.3/FurniLab3D-x64.msi",
+    "sha256":  "79CBD73E321522F647B0D913BD5AC0A6032C2C5AE237A1C11DBB8A03E1DC7FE6",
+    "notes_bg":  "- Поправки и подобрения.",
     "notes_en":  ""
 }
