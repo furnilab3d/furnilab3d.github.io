@@ -6,7 +6,7 @@
 <title>FurniLab3D – free 3D furniture design software: kitchens, wardrobes, cutting lists</title>
 <meta name="description" content="Free Windows program for designing kitchens, wardrobes, beds and cabinet furniture in 3D, with cutting plans, quotes, drawings with every hole and orders for the cutting service.">
 <meta name="keywords" content="furniture design software, kitchen design, wardrobe design, cutting list, cut optimizer, cabinet design, free, 3D">
-<meta name="google-site-verification" content="UOkbOm3qOABgMGclfV0gUYEIrQHHlKlefH04AjQR_gI" />
+<meta name="google-site-verification" content="UOkbOm3qOABgMGclfV0gUYEIrQHHlKlefH04AjQR_gI">
 <link rel="canonical" href="https://furnilab3d.github.io/">
 <link rel="alternate" hreflang="en" href="https://furnilab3d.github.io/">
 <link rel="alternate" hreflang="bg" href="https://furnilab3d.github.io/bg/">
@@ -124,6 +124,7 @@
         <dt>Recipient</dt><dd class="js-recipient"></dd>
         <dt>IBAN</dt><dd><code class="js-iban"></code> <button type="button" class="copy js-copy-iban">Copy</button></dd>
         <dt>BIC</dt><dd><code class="js-bic"></code></dd>
+        <dt>Bank</dt><dd class="js-bank-name"></dd>
         <dt>Reference</dt><dd>Donation FurniLab3D</dd>
       </dl>
     </div>
@@ -155,6 +156,7 @@
   document.querySelectorAll(".js-recipient").forEach(function (e) { e.textContent = c.recipient || ""; });
   document.querySelectorAll(".js-iban").forEach(function (e) { e.textContent = c.iban || ""; });
   document.querySelectorAll(".js-bic").forEach(function (e) { e.textContent = c.bic || ""; });
+  document.querySelectorAll(".js-bank-name").forEach(function (e) { e.textContent = c.bank || ""; });
   document.querySelectorAll(".js-copy-iban").forEach(function (b) {
     b.addEventListener("click", function () {
       if (navigator.clipboard) { navigator.clipboard.writeText((c.iban || "").replace(/\s/g, "")); b.textContent = "✓"; }

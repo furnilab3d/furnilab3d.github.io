@@ -6,8 +6,9 @@ window.FURNILAB = {
   // Donation page, e.g. "https://ko-fi.com/yourname"
   donateUrl: "",
   // Bank transfer (SEPA, euro); an empty IBAN hides the bank details.
-  recipient: "",
-  iban: "",
-  bic: "",
+  recipient: "VESELIN VENTSISLAVOV IVANOV (ВЕСЕЛИН ВЕНЦИСЛАВОВ ИВАНОВ)",
+  iban: "BG31 TBIB 9310 4076 2204 01",
+  bic: "TBIBBGSFXXX",
+  bank: "TBI Bank EAD",
   email: "furnilab3d@gmail.com",
 };
