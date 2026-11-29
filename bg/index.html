@@ -34,6 +34,7 @@
       <a class="hide-sm" href="#features">Възможности</a>
       <a class="hide-sm" href="#how">Как работи</a>
       <a href="#download">Изтегли</a>
+      <a class="nav-donate js-support-link" href="#support">❤ Подкрепи</a>
       <a class="lang" href="https://furnilab3d.github.io/" hreflang="en">EN</a>
     </nav>
   </div>
@@ -112,14 +113,18 @@
   </div>
 </section>
 
-<section class="alt js-support">
+<section id="support" class="alt js-support">
   <div class="wrap">
     <div class="support">
       <p><b>Подкрепи проекта</b><br>FurniLab3D е безплатна. Ако ти е спестила време или пари, можеш да подкрепиш развитието ѝ.</p>
-      <a class="btn warm js-donate" href="#">❤ Дарение</a>
+      <a class="btn warm js-donate" href="#">☕ Buy Me a Coffee</a>
     </div>
     <div class="bank js-bank">
+      <img class="qr" src="../donate-qr.png" width="170" height="170"
+           alt="SEPA QR code" title="SEPA QR (EPC)">
       <b>Банков превод (SEPA, в евро)</b>
+      <p class="qr-note">Сканирай QR кода с банковото приложение на телефона – много банки в Европа попълват превода сами.</p>
+      <p class="phone-note">На телефон: натисни „Копирай“ до IBAN и го постави в банковото си приложение.</p>
       <dl>
         <dt>Получател</dt><dd class="js-recipient"></dd>
         <dt>IBAN</dt><dd><code class="js-iban"></code> <button type="button" class="copy js-copy-iban">Копирай</button></dd>
@@ -128,6 +133,7 @@
         <dt>Основание</dt><dd>Дарение FurniLab3D</dd>
       </dl>
     </div>
+    <p class="disclaimer">Даренията са изцяло доброволни. Те не дават право на собственост или други права върху програмата и не са плащане за услуга – FurniLab3D остава безплатна за всички.</p>
   </div>
 </section>
 
@@ -148,7 +154,7 @@
 
   // Support: shown when there is a donation page or bank details.
   var bank = c.iban && c.iban.length > 0;
-  if (!c.donateUrl && !bank) { document.querySelectorAll(".js-support").forEach(function (e) { e.style.display = "none"; }); }
+  if (!c.donateUrl && !bank) { document.querySelectorAll(".js-support, .js-support-link").forEach(function (e) { e.style.display = "none"; }); }
   document.querySelectorAll(".js-donate").forEach(function (a) {
     if (c.donateUrl) { a.href = c.donateUrl; a.target = "_blank"; a.rel = "noopener"; } else { a.style.display = "none"; }
   });
