@@ -1,7 +1,7 @@
 {
-  "version": "0.0.0",
-  "installer": "",
-  "sha256": "",
-  "notes_bg": "Все още няма издадена версия за изтегляне.",
-  "notes_en": "No version has been released for download yet."
+    "version":  "0.12.0",
+    "installer":  "https://github.com/furnilab3d/furnilab3d.github.io/releases/download/v0.12.0/FurniLab3D-x64.msi",
+    "sha256":  "7BF4E70E07C2624124A23A024ECA9F5C8BE9D92CEEA16F8366A107E709FD2946",
+    "notes_bg":  "- Автоматично обновяване: при стартиране програмата проверява сайта за нова версия и предлага „Изтегли и инсталирай“;\n  инсталаторът се проверява по контролна сума (SHA-256) преди да се пусне.\n- Помощ → Провери за обновления; Настройки → Проверявай за обновления при стартиране.\n- Скрипт `scripts/prepare-release.ps1` подготвя издаването: инсталатор, контролна сума и `version.json` за сайта.",
+    "notes_en":  ""
 }
