@@ -1,7 +1,7 @@
 {
-    "version":  "0.13.0",
-    "installer":  "https://github.com/furnilab3d/furnilab3d.github.io/releases/download/v0.13.0/FurniLab3D-x64.msi",
-    "sha256":  "C379AB62AB72371792AF556C2F74AF5A53A4BB9F2818B51CB05FA36CBD422E9A",
-    "notes_bg":  "- Шест езика: английски (по подразбиране), български, немски, френски, испански и италиански.\n- Инсталаторът пита на кой език да тръгне програмата; после се сменя от Настройки → Език.\n- „За програмата“ без бутон „Затвори“ (затваря се с Esc или ×).\n- Дарения и по банков път (IBAN); дискретна връзка „Подкрепи проекта“ в лентата за състояние и в менюто „Помощ“.\n- Сайтът: отделни страници на английски и български, sitemap, robots, данни за търсачките и картинка за споделяне.",
+    "version":  "0.13.1",
+    "installer":  "https://github.com/furnilab3d/furnilab3d.github.io/releases/download/v0.13.1/FurniLab3D-x64.msi",
+    "sha256":  "674F49E54BAA120BCB3D6713CC634BE8329FFFC2ADAA723A1062E11C3A33B269",
+    "notes_bg":  "- google.search index",
     "notes_en":  ""
 }
