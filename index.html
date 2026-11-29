@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FurniLab3D – проектиране на мебели в 3D</title>
+<meta name="description" content="Безплатна програма за проектиране на кухни, гардероби, легла и корпусни мебели в 3D – с разкрой, оферта, чертежи и заявка за цеха.">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="styles.css">
+<script src="config.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <img src="logo.png" alt=""><b>FurniLab3D</b>
+    <nav>
+      <a class="hide-sm" href="#features"><span data-bg>Възможности</span><span data-en>Features</span></a>
+      <a class="hide-sm" href="#how"><span data-bg>Как работи</span><span data-en>How it works</span></a>
+      <a href="#download"><span data-bg>Изтегли</span><span data-en>Download</span></a>
+      <button class="lang" id="lang" type="button">EN</button>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1><span data-bg>Проектирай мебелите си в 3D – от скицата до заявката за цеха</span><span data-en>Design your furniture in 3D – from the sketch to the cutting order</span></h1>
+      <p><span data-bg>Кухни, гардероби, легла и всякакви корпусни мебели. Разкрой на плочите, оферта, чертежи с отворите и готова заявка за разкрой и кантиране.</span><span data-en>Kitchens, wardrobes, beds and any cabinet furniture. Cutting plans, a quote, drawings with every hole and a ready order for cutting and edging.</span></p>
+      <a class="btn primary js-download" href="#download">⬇ <span data-bg>Изтегли безплатно</span><span data-en>Download for free</span></a>
+      <a class="btn ghost" href="#features"><span data-bg>Виж повече</span><span data-en>Learn more</span></a>
+      <div class="note"><span data-bg>Windows 10 и 11 (64-bit) · на български и английски</span><span data-en>Windows 10 and 11 (64-bit) · in Bulgarian and English</span></div>
+    </div>
+    <!-- Illustration: a kitchen elevation in the program's colours -->
+    <svg viewBox="0 0 520 360" role="img" aria-label="Kitchen">
+      <rect x="10" y="10" width="500" height="340" rx="14" fill="#f6f4f0"/>
+      <g stroke="#3a3d42" stroke-width="2">
+        <rect x="40" y="40" width="90" height="120" fill="#fafafa"/><rect x="130" y="40" width="90" height="120" fill="#fafafa"/>
+        <rect x="290" y="40" width="90" height="120" fill="#fafafa"/><rect x="380" y="40" width="100" height="120" fill="#fafafa"/>
+        <rect x="222" y="40" width="66" height="96" fill="#dfe3e8"/><rect x="222" y="136" width="66" height="22" fill="#9ea2a6"/>
+        <rect x="30" y="196" width="460" height="12" fill="#cfcac2"/>
+        <rect x="40" y="208" width="90" height="110" fill="#fafafa"/><rect x="130" y="208" width="90" height="110" fill="#fafafa"/>
+        <rect x="220" y="208" width="70" height="110" fill="#2b2d30"/><rect x="290" y="208" width="90" height="110" fill="#fafafa"/>
+        <rect x="380" y="208" width="100" height="36" fill="#fafafa"/><rect x="380" y="244" width="100" height="36" fill="#fafafa"/><rect x="380" y="280" width="100" height="38" fill="#fafafa"/>
+      </g>
+      <g fill="#b8bbbe">
+        <rect x="118" y="120" width="5" height="28"/><rect x="137" y="120" width="5" height="28"/><rect x="368" y="120" width="5" height="28"/><rect x="387" y="120" width="5" height="28"/>
+        <rect x="118" y="216" width="5" height="28"/><rect x="137" y="216" width="5" height="28"/><rect x="368" y="216" width="5" height="28"/>
+        <rect x="415" y="222" width="30" height="5"/><rect x="415" y="258" width="30" height="5"/><rect x="415" y="294" width="30" height="5"/>
+      </g>
+      <rect x="230" y="222" width="50" height="60" rx="4" fill="#3d4046"/>
+      <g fill="#141414"><circle cx="240" cy="200" r="6"/><circle cx="270" cy="200" r="6"/></g>
+      <rect x="300" y="194" width="60" height="4" rx="2" fill="#e9e0cc"/>
+      <rect x="10" y="318" width="500" height="32" rx="0" fill="#e8dcc8"/>
+    </svg>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <h2><span data-bg>Всичко за корпусните мебели на едно място</span><span data-en>Everything for cabinet furniture in one place</span></h2>
+    <p class="lead"><span data-bg>Мислена е за хора, които сами проектират и поръчват разкроя си.</span><span data-en>Made for people who design their furniture and order the cutting themselves.</span></p>
+    <div class="grid">
+      <div class="card"><div class="ico">🧊</div><h3><span data-bg>3D и 2D</span><span data-en>3D and 2D</span></h3><p><span data-bg>Стаята с чупки и ниши, план отгоре и изглед на всяка стена. Вратите и чекмеджетата се отварят с клик.</span><span data-en>Rooms with corners and niches, a plan view and an elevation of any wall. Doors and drawers open with a click.</span></p></div>
+      <div class="card"><div class="ico">🍳</div><h3><span data-bg>Кухни</span><span data-en>Kitchens</span></h3><p><span data-bg>Долни и горни шкафове, колони, ъглови, клапи, уреди за вграждане с шкафа им, плот и гръб.</span><span data-en>Base and wall units, tall and corner units, flaps, built-in appliances with their housing, worktop and backsplash.</span></p></div>
+      <div class="card"><div class="ico">🚪</div><h3><span data-bg>Гардероби и спални</span><span data-en>Wardrobes and bedrooms</span></h3><p><span data-bg>Редове и отделения, лостове, чекмеджета, двойни, плъзгащи и падащи врати; легла с ламели, ракла или повдигащ механизъм.</span><span data-en>Rows and compartments, rails, drawers, double, sliding and drop-down doors; beds with slats, storage or a lift.</span></p></div>
+      <div class="card"><div class="ico">📐</div><h3><span data-bg>Разкрой</span><span data-en>Cutting plans</span></h3><p><span data-bg>Оптимизиран разкрой на плочите с рез и окрайчване, кант по страни и няколко формата на плоча.</span><span data-en>Optimised sheet layouts with kerf and trim, edging per side and several sheet formats.</span></p></div>
+      <div class="card"><div class="ico">💶</div><h3><span data-bg>Оферта</span><span data-en>Quote</span></h3><p><span data-bg>Плочи, кант, дръжки, уреди, труд и услугите на цеха – в евро, с ДДС.</span><span data-en>Boards, edging, handles, appliances, labour and workshop services – in euro, with VAT.</span></p></div>
+      <div class="card"><div class="ico">🔩</div><h3><span data-bg>Чертежи и отвори</span><span data-en>Drawings and holes</span></h3><p><span data-bg>Всеки шкаф с пантите, отворите и сглобката; чертежи на стените; PDF за печат.</span><span data-en>Every cabinet with hinges, holes and joints; wall elevations; PDF for printing.</span></p></div>
+      <div class="card"><div class="ico">📄</div><h3><span data-bg>Заявка за цеха</span><span data-en>Order for the workshop</span></h3><p><span data-bg>Excel по образеца на цеховете за разкрой и кантиране; внасяне от MaxCut.</span><span data-en>Excel in the layout cutting services use; import from MaxCut.</span></p></div>
+      <div class="card"><div class="ico">📷</div><h3><span data-bg>Проект от снимка</span><span data-en>Project from a photo</span></h3><p><span data-bg>Снимай скица на ръка и програмата предлага модулите (с Claude API).</span><span data-en>Photograph a hand sketch and the program suggests the modules (with the Claude API).</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="alt">
+  <div class="wrap">
+    <h2><span data-bg>Как работи</span><span data-en>How it works</span></h2>
+    <p class="lead"><span data-bg>Три стъпки от идеята до поръчката.</span><span data-en>Three steps from the idea to the order.</span></p>
+    <div class="steps">
+      <div><b><span data-bg>Стаята</span><span data-en>The room</span></b><br><span data-bg>Избери помещението и формата – правоъгълна, Г-образна, с ниша или по точки – с вратите и прозорците.</span><span data-en>Choose the room and its shape – rectangular, L-shaped, with a niche or by points – with doors and windows.</span></div>
+      <div><b><span data-bg>Мебелите</span><span data-en>The furniture</span></b><br><span data-bg>Добави шкафове, гардероби, легла и уреди; настрой размери, отделения, врати, декори и дръжки.</span><span data-en>Add cabinets, wardrobes, beds and appliances; set sizes, compartments, doors, decors and handles.</span></div>
+      <div><b><span data-bg>Разкрой и поръчка</span><span data-en>Cutting and order</span></b><br><span data-bg>Виж плочите и цената, изнеси PDF и Excel и изпрати заявката на цеха.</span><span data-en>See the sheets and the price, export PDF and Excel and send the order to the workshop.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="download">
+  <div class="wrap download">
+    <h2><span data-bg>Изтегли FurniLab3D</span><span data-en>Download FurniLab3D</span></h2>
+    <p class="lead"><span data-bg>Безплатна. Инсталира се с един файл, без нужда от друг софтуер.</span><span data-en>Free. One installer, nothing else needed.</span></p>
+    <a class="btn primary js-download" style="background:var(--accent);color:#fff" href="#download">⬇ <span data-bg>Изтегли за Windows</span><span data-en>Download for Windows</span> <span class="js-version"></span></a>
+    <div class="req js-soon"><span data-bg>Инсталационният файл идва скоро.</span><span data-en>The installer is coming soon.</span></div>
+    <div class="req"><span data-bg>Windows 10 или 11, 64-bit · видеокарта с DirectX 11 · около 500 MB място</span><span data-en>Windows 10 or 11, 64-bit · DirectX 11 graphics · about 500 MB of disk</span></div>
+  </div>
+</section>
+
+<section class="alt js-support">
+  <div class="wrap">
+    <div class="support">
+      <p><b><span data-bg>Подкрепи проекта</span><span data-en>Support the project</span></b><br><span data-bg>FurniLab3D е безплатна. Ако ти е спестила време или пари, можеш да подкрепиш развитието ѝ.</span><span data-en>FurniLab3D is free. If it saved you time or money, you can support its development.</span></p>
+      <a class="btn warm js-donate" href="#">❤ <span data-bg>Дарение</span><span data-en>Donate</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span class="js-year"></span> FurniLab3D</span>
+    <span><span data-bg>Връзка:</span><span data-en>Contact:</span> <a class="js-email" href="#"></a></span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var c = window.FURNILAB || {};
+  // Language: remembered, otherwise from the browser.
+  var saved = null;
+  try { saved = localStorage.getItem("furnilab-lang"); } catch (e) {}
+  var lang = saved || ((navigator.language || "bg").toLowerCase().indexOf("bg") === 0 ? "bg" : "en");
+  function setLang(l) {
+    document.documentElement.lang = l;
+    document.getElementById("lang").textContent = l === "bg" ? "EN" : "БГ";
+    document.title = l === "bg" ? "FurniLab3D – проектиране на мебели в 3D" : "FurniLab3D – furniture design in 3D";
+    try { localStorage.setItem("furnilab-lang", l); } catch (e) {}
+  }
+  setLang(lang);
+  document.getElementById("lang").addEventListener("click", function () { setLang(document.documentElement.lang === "bg" ? "en" : "bg"); });
+
+  // Download: the installer link when there is one, otherwise "coming soon".
+  document.querySelectorAll(".js-download").forEach(function (a) {
+    if (c.downloadUrl) { a.href = c.downloadUrl; } else if (a.closest("#download")) { a.setAttribute("aria-disabled", "true"); }
+  });
+  document.querySelectorAll(".js-soon").forEach(function (e) { e.style.display = c.downloadUrl ? "none" : ""; });
+  document.querySelectorAll(".js-version").forEach(function (e) { e.textContent = c.version ? "· " + c.version : ""; });
+
+  // Donation block only when the page exists.
+  if (c.donateUrl) { document.querySelectorAll(".js-donate").forEach(function (a) { a.href = c.donateUrl; a.target = "_blank"; a.rel = "noopener"; }); }
+  else { document.querySelectorAll(".js-support").forEach(function (e) { e.style.display = "none"; }); }
+
+  document.querySelectorAll(".js-email").forEach(function (a) { a.href = "mailto:" + c.email; a.textContent = c.email; });
+  document.querySelectorAll(".js-year").forEach(function (e) { e.textContent = new Date().getFullYear(); });
+})();
+</script>
+</body>
+</html>
